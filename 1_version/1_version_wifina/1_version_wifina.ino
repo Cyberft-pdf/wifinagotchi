@@ -1,5 +1,6 @@
 #include <Arduino.h>
 #include <WiFi.h>
+#include <Adafruit_GFX.h>
 #include <SPI.h>
 #include <Preferences.h>
 #include <Fonts/FreeMonoBold9pt7b.h>
